@@ -38,16 +38,4 @@ public class CoffeeConfig {
                 false
         );
     }
-
-    @Bean
-    public ArrayList<Coffee> coffeeList() {
-
-        ArrayList<Coffee> coffees = new ArrayList<>();
-
-        coffees.add(coffee1());
-        coffees.add(coffee2());
-        coffees.add(coffee3());
-
-        return coffees;
-    }
 }
